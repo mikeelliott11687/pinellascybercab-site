@@ -20,8 +20,8 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{position:relative;font-family:Inter,system-ui,sans-serif;color:#fff;background:#0d0f1a;overflow-x:hidden}
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;background:#1d1535 url(hero.jpg) center bottom/cover no-repeat}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,26,.6) 0%,rgba(13,15,26,.18) 32%,rgba(13,15,26,0) 52%,rgba(13,15,26,.55) 100%)}
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;background:#0b0d1a url(hero.jpg) center 60%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,26,.62) 0%,rgba(13,15,26,.2) 28%,rgba(13,15,26,0) 48%,rgba(13,15,26,.45) 100%)}
 header,main,.hero-foot{position:relative;z-index:1;padding:28px clamp(20px,5vw,64px)}
 .brand{font-family:Orbitron,sans-serif;font-weight:600;letter-spacing:.28em;font-size:clamp(.75rem,1.6vw,.95rem);text-transform:uppercase;opacity:.9}
 main{text-align:center;margin-top:clamp(4px,2vh,28px)}
@@ -37,16 +37,15 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,6.4vw,
 .refs .sep{margin:0 12px;opacity:.6}
 .hero-foot{margin-top:auto;text-align:center;font-size:.8rem;opacity:.75;letter-spacing:.06em}
 .legal{background:#0d0f1a;padding:32px clamp(20px,5vw,64px) 48px}
-.legal p{max-width:72ch;margin:0 auto;font-size:.8rem;line-height:1.65;font-weight:300;opacity:.82;text-align:left}.legal .credit{max-width:calc(72ch*.8/.7);margin-top:18px;font-size:.7rem;opacity:.7}.legal .credit a{color:#ffd2b0}
+.legal p{max-width:72ch;margin:0 auto;font-size:.8rem;line-height:1.65;font-weight:300;opacity:.82;text-align:left}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes glow{50%{opacity:.5;width:140px}}
-@media (max-aspect-ratio:1/1){.hero{background-image:url(hero-m.jpg)}}
-@media (max-width:600px){.refs{flex-direction:column;align-items:center;gap:10px}.refs .sep{display:none}main{margin-top:8px}h1{font-size:clamp(2rem,11vw,2.6rem)}.btn{min-width:0;padding:14px 28px}}
+@media (max-width:600px){.hero{background-color:#0b0d1a;background-size:auto min(62%,calc(100% - 320px));background-position:36% 100%}.refs{flex-direction:column;align-items:center;gap:10px}.refs .sep{display:none}main{margin-top:8px}h1{font-size:clamp(2rem,11vw,2.6rem)}.btn{min-width:0;padding:14px 28px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
-<div class="hero" role="img" aria-label="A gold Cybercab driving along a palm-lined causeway at sunset">
+<div class="hero" role="img" aria-label="A Cybercab driving along a palm-lined causeway at sunset">
 <header><div class="brand">Pinellas Cybercab</div></header>
 <main>
 <h1>Coming Soon!</h1>
@@ -59,7 +58,6 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,6.4vw,
 </div>
 <footer class="legal">
 <p>Pinellas Cybercab is a planned business in Pinellas County, Florida. It has not yet been formed, and this website is for general information only. Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security or investment, and we are not accepting money or commitments of any kind through this site. Signing up only subscribes you to news about the planned service. Pinellas Cybercab is independent and is not affiliated with, sponsored by, or endorsed by Tesla, Inc. 'Tesla' and 'Cybercab' are trademarks or pending trademarks of Tesla, Inc., used here only to describe vehicles.</p>
-<p class="credit">Car photo: Daniel Lu, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_on_Interstate_280_near_Palo_Alto_dllu.jpg">Tesla Cybercab on Interstate 280 near Palo Alto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, modified (cut out, color graded, perspective adjusted and composited on a new background). This image is shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
 </footer>
 </body>
 </html>
