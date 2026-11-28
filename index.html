@@ -20,7 +20,7 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Inter,system-ui,sans-serif;color:#fff;background:#0d0f1a;overflow-x:hidden}
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;background:url(hero.jpg) center 65%/cover no-repeat}
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;background:url(hero.jpg) center center/cover no-repeat}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,26,.85) 0%,rgba(13,15,26,.35) 40%,rgba(13,15,26,0) 60%,rgba(13,15,26,.75) 100%)}
 header,main,.hero-foot{position:relative;z-index:1;padding:28px clamp(20px,5vw,64px)}
 .brand{font-family:Orbitron,sans-serif;font-weight:600;letter-spacing:.28em;font-size:clamp(.75rem,1.6vw,.95rem);text-transform:uppercase;opacity:.9}
@@ -41,16 +41,16 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,8vw,6.
 .signup-thanks{margin-top:4px;font-size:1rem;font-weight:300;letter-spacing:.04em;opacity:.95}
 .hero-foot{text-align:center;font-size:.8rem;opacity:.75;letter-spacing:.06em}
 .legal{background:#0d0f1a;padding:32px clamp(20px,5vw,64px) 48px}
-.legal p{max-width:72ch;margin:0 auto;font-size:.8rem;line-height:1.65;font-weight:300;opacity:.82;text-align:left}
+.legal p{max-width:72ch;margin:0 auto;font-size:.8rem;line-height:1.65;font-weight:300;opacity:.82;text-align:left}.legal .credit{margin-top:18px;font-size:.7rem;opacity:.7}.legal .credit a{color:#ffd2b0}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes glow{50%{opacity:.5;width:140px}}
-@media (max-width:600px){.hero{background-position:38% 70%}main{margin-top:-28vh}h1{font-size:clamp(2rem,11vw,2.6rem)}.signup{grid-template-columns:1fr;gap:10px;margin-top:16px}.btn{width:100%;min-width:0;padding:14px 24px}}
+@media (max-width:600px){.hero{background-position:65% center}main{margin-top:-28vh}h1{font-size:clamp(2rem,11vw,2.6rem)}.signup{grid-template-columns:1fr;gap:10px;margin-top:16px}.btn{width:100%;min-width:0;padding:14px 24px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
-<div class="hero" role="img" aria-label="A futuristic robotaxi on a palm-lined Gulf Coast causeway at sunset">
+<div class="hero" role="img" aria-label="A Cybercab with its butterfly door open, photographed at Santana Row">
 <header><div class="brand">Pinellas Cybercab</div></header>
 <main>
 <h1>Coming Soon!</h1>
@@ -80,6 +80,7 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,8vw,6.
 </div>
 <footer class="legal">
 <p>Pinellas Cybercab is a planned business in Pinellas County, Florida. It has not yet been formed, and this website is for general information only. Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security or investment, and we are not accepting money or commitments of any kind through this site. Signing up only subscribes you to news about the planned service. Pinellas Cybercab is independent and is not affiliated with, sponsored by, or endorsed by Tesla, Inc. 'Tesla' and 'Cybercab' are trademarks or pending trademarks of Tesla, Inc., used here only to describe vehicles.</p>
+<p class="credit">Photo: Daniel Lu, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg">Tesla Cybercab at Santana Row</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped.</p>
 </footer>
 <script>
 (function(){
