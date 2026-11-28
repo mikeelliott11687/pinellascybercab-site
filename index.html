@@ -30,7 +30,7 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,8vw,6.
 .bar{width:90px;height:3px;margin:16px auto 0;border-radius:3px;background:linear-gradient(90deg,#ff9a5a,#7b5cff);box-shadow:0 0 18px rgba(255,154,90,.7);animation:glow 2.4s ease-in-out infinite}
 .signup{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;width:min(540px,100%);margin:18px auto 0;animation:rise 1.2s .4s ease-out both}
 .signup-label,.signup-email,.signup-phone,.signup-actions,.signup-thanks{grid-column:1/-1}
-.signup-label{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8;font-weight:300}
+.signup-label{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8;font-weight:300}.req{color:#ff9a5a;font-weight:400}
 .signup input{width:100%;height:46px;font-family:Inter,system-ui,sans-serif;font-size:1rem;color:#fff;background:rgba(13,15,26,.55);border:1.5px solid rgba(255,210,176,.9);border-radius:6px;padding:0 16px;outline:none;box-shadow:0 0 16px rgba(201,184,255,.2);backdrop-filter:blur(6px)}
 .signup input::placeholder{color:rgba(255,255,255,.65)}
 .signup input:focus{border-color:#fff}
@@ -57,18 +57,18 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,8vw,6.
 <p class="byline">The future of transportation.</p>
 <div class="bar"></div>
 <form class="signup" id="signup" aria-label="Pinellas Cybercab updates">
-<p class="signup-label">Pinellas Cybercab updates</p>
-<label class="sr-only" for="first-name">First name</label>
-<input type="text" id="first-name" name="ENTRY_FIRST_NAME" autocomplete="given-name" placeholder="First name">
+<p class="signup-label">Pinellas Cybercab updates <span class="req">*</span> Required</p>
+<label class="sr-only" for="first-name">First name (required)</label>
+<input type="text" id="first-name" name="entry.1894138721" required autocomplete="given-name" placeholder="First name *">
 <label class="sr-only" for="last-name">Last name</label>
-<input type="text" id="last-name" name="ENTRY_LAST_NAME" autocomplete="family-name" placeholder="Last name">
+<input type="text" id="last-name" name="entry.1750929432" autocomplete="family-name" placeholder="Last name">
 <div class="signup-email">
 <label class="sr-only" for="email">Email address (required)</label>
-<input type="email" id="email" name="ENTRY_EMAIL" required autocomplete="email" placeholder="Email" inputmode="email">
+<input type="email" id="email" name="entry.2113014029" required autocomplete="email" placeholder="Email *" inputmode="email">
 </div>
 <div class="signup-phone">
 <label class="sr-only" for="phone">Phone</label>
-<input type="tel" id="phone" name="ENTRY_PHONE" autocomplete="tel" placeholder="Phone" inputmode="tel">
+<input type="tel" id="phone" name="entry.1728785600" autocomplete="tel" placeholder="Phone" inputmode="tel">
 </div>
 <div class="signup-actions">
 <button class="btn" type="submit">Get launch updates</button>
@@ -83,14 +83,11 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,8vw,6.
 </footer>
 <script>
 (function(){
-  /* Replace the ENTRY_* placeholders with Google Form field ids after Mike
-     finishes the form: entry.NNNNN for Short answer questions, or
-     emailAddress if Google's "collect email addresses" setting is on. */
   var FIELD = {
-    email: 'ENTRY_EMAIL',
-    firstName: 'ENTRY_FIRST_NAME',
-    lastName: 'ENTRY_LAST_NAME',
-    phone: 'ENTRY_PHONE'
+    email: 'entry.2113014029',
+    firstName: 'entry.1894138721',
+    lastName: 'entry.1750929432',
+    phone: 'entry.1728785600'
   };
   var endpoint = 'https://docs.google.com/forms/d/e/1FAIpQLSf0vR-VcAvpoHh3Kh_Ck_NsSbz9z_iuR4VIPWHW3AaaD1Y83g/formResponse';
   var form = document.getElementById('signup');
@@ -101,8 +98,8 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,8vw,6.
   form.addEventListener('submit', function(e){
     e.preventDefault();
     var email = document.getElementById('email');
-    if(!email.checkValidity()){
-      email.reportValidity();
+    if(!form.checkValidity()){
+      form.reportValidity();
       return;
     }
     var btn = form.querySelector('button');
