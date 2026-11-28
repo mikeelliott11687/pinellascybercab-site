@@ -19,106 +19,54 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,sans-serif;color:#fff;background:#0d0f1a;overflow-x:hidden}
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;background:url(hero.jpg) center center/cover no-repeat}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,26,.85) 0%,rgba(13,15,26,.35) 40%,rgba(13,15,26,0) 60%,rgba(13,15,26,.75) 100%)}
+body{position:relative;font-family:Inter,system-ui,sans-serif;color:#fff;background:#0d0f1a;overflow-x:hidden}
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;background:#1d1535 url(hero.jpg) center bottom/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,26,.6) 0%,rgba(13,15,26,.18) 32%,rgba(13,15,26,0) 52%,rgba(13,15,26,.55) 100%)}
 header,main,.hero-foot{position:relative;z-index:1;padding:28px clamp(20px,5vw,64px)}
 .brand{font-family:Orbitron,sans-serif;font-weight:600;letter-spacing:.28em;font-size:clamp(.75rem,1.6vw,.95rem);text-transform:uppercase;opacity:.9}
-main{text-align:center;margin-top:-40vh}
-h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,8vw,6.5rem);line-height:1;letter-spacing:.02em;background:linear-gradient(90deg,#fff 0%,#ffd2b0 45%,#c9b8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(255,170,120,.15);animation:rise 1.2s ease-out both}
+main{text-align:center;margin-top:clamp(4px,2vh,28px)}
+h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,6.4vw,5.4rem);line-height:1;letter-spacing:.02em;background:linear-gradient(90deg,#fff 0%,#ffd2b0 45%,#c9b8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(255,170,120,.15);animation:rise 1.2s ease-out both}
 .byline{margin-top:14px;font-weight:300;font-size:clamp(1.05rem,2.6vw,1.6rem);letter-spacing:.12em;text-transform:uppercase;opacity:.92;animation:rise 1.2s .25s ease-out both}
 .bar{width:90px;height:3px;margin:16px auto 0;border-radius:3px;background:linear-gradient(90deg,#ff9a5a,#7b5cff);box-shadow:0 0 18px rgba(255,154,90,.7);animation:glow 2.4s ease-in-out infinite}
-.signup{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;width:min(540px,100%);margin:18px auto 0;animation:rise 1.2s .4s ease-out both}
-.signup-label,.signup-email,.signup-phone,.signup-actions,.signup-thanks{grid-column:1/-1}
-.signup-label{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8;font-weight:300}.req{color:#ff9a5a;font-weight:400}
-.signup input{width:100%;height:46px;font-family:Inter,system-ui,sans-serif;font-size:1rem;color:#fff;background:rgba(13,15,26,.55);border:1.5px solid rgba(255,210,176,.9);border-radius:6px;padding:0 16px;outline:none;box-shadow:0 0 16px rgba(201,184,255,.2);backdrop-filter:blur(6px)}
-.signup input::placeholder{color:rgba(255,255,255,.65)}
-.signup input:focus{border-color:#fff}
-.signup-actions{display:flex;justify-content:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;font-family:Orbitron,sans-serif;font-weight:600;font-size:clamp(.68rem,1.3vw,.82rem);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:12px 24px;border-radius:6px;line-height:1.2;cursor:pointer;color:#0d0f1a;background:linear-gradient(90deg,#ff9a5a,#7b5cff);box-shadow:0 0 22px rgba(255,154,90,.45);border:0;min-width:260px;transition:transform .2s ease,box-shadow .2s ease}
 .btn:hover{transform:translateY(-1px);box-shadow:0 0 28px rgba(255,154,90,.7)}
-.btn:disabled{opacity:.7;cursor:wait;transform:none}
-.signup-thanks{margin-top:4px;font-size:1rem;font-weight:300;letter-spacing:.04em;opacity:.95}
-.hero-foot{text-align:center;font-size:.8rem;opacity:.75;letter-spacing:.06em}
+.cta{margin-top:22px;animation:rise 1.2s .4s ease-out both}
+.refs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 0;margin-top:16px;font-size:.78rem;letter-spacing:.04em;opacity:.8;animation:rise 1.2s .55s ease-out both}
+.refs a{white-space:nowrap;color:#fff;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.45)}
+.refs a:hover{text-decoration-color:#ffd2b0;color:#ffd2b0}
+.refs .sep{margin:0 12px;opacity:.6}
+.watch{position:relative;z-index:1;background:#0d0f1a;padding:28px 20px 4px}
+.watch .twitter-tweet,.watch .twitter-tweet-rendered{margin:0 auto!important}
+@media (min-width:1100px) and (min-height:780px) and (min-aspect-ratio:11/10){.watch{position:absolute;right:clamp(24px,3.5vw,64px);top:clamp(250px,33vh,330px);width:300px;padding:0;background:none}}
+.hero-foot{margin-top:auto;text-align:center;font-size:.8rem;opacity:.75;letter-spacing:.06em}
 .legal{background:#0d0f1a;padding:32px clamp(20px,5vw,64px) 48px}
-.legal p{max-width:72ch;margin:0 auto;font-size:.8rem;line-height:1.65;font-weight:300;opacity:.82;text-align:left}.legal .credit{margin-top:18px;font-size:.7rem;opacity:.7}.legal .credit a{color:#ffd2b0}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.legal p{max-width:72ch;margin:0 auto;font-size:.8rem;line-height:1.65;font-weight:300;opacity:.82;text-align:left}.legal .credit{max-width:calc(72ch*.8/.7);margin-top:18px;font-size:.7rem;opacity:.7}.legal .credit a{color:#ffd2b0}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes glow{50%{opacity:.5;width:140px}}
-@media (max-width:600px){.hero{background-position:65% center}main{margin-top:-28vh}h1{font-size:clamp(2rem,11vw,2.6rem)}.signup{grid-template-columns:1fr;gap:10px;margin-top:16px}.btn{width:100%;min-width:0;padding:14px 24px}}
+@media (max-aspect-ratio:1/1){.hero{background-image:url(hero-m.jpg)}}
+@media (max-width:600px){.refs .sep{display:none}main{margin-top:8px}h1{font-size:clamp(2rem,11vw,2.6rem)}.btn{min-width:0;padding:14px 28px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
-<div class="hero" role="img" aria-label="A Cybercab with its butterfly door open, photographed at Santana Row">
+<div class="hero" role="img" aria-label="A gold Cybercab driving along a palm-lined causeway at sunset">
 <header><div class="brand">Pinellas Cybercab</div></header>
 <main>
 <h1>Coming Soon!</h1>
 <p class="byline">The future of transportation.</p>
 <div class="bar"></div>
-<form class="signup" id="signup" aria-label="Pinellas Cybercab updates">
-<p class="signup-label">Pinellas Cybercab updates <span class="req">*</span> Required</p>
-<label class="sr-only" for="first-name">First name (required)</label>
-<input type="text" id="first-name" name="entry.1894138721" required autocomplete="given-name" placeholder="First name *">
-<label class="sr-only" for="last-name">Last name</label>
-<input type="text" id="last-name" name="entry.1750929432" autocomplete="family-name" placeholder="Last name">
-<div class="signup-email">
-<label class="sr-only" for="email">Email address (required)</label>
-<input type="email" id="email" name="entry.2113014029" required autocomplete="email" placeholder="Email *" inputmode="email">
-</div>
-<div class="signup-phone">
-<label class="sr-only" for="phone">Phone</label>
-<input type="tel" id="phone" name="entry.1728785600" autocomplete="tel" placeholder="Phone" inputmode="tel">
-</div>
-<div class="signup-actions">
-<button class="btn" type="submit">Get launch updates</button>
-</div>
-<p class="signup-thanks" id="thanks" hidden>Thanks. You are signed up for Pinellas Cybercab updates.</p>
-</form>
+<p class="cta"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf0vR-VcAvpoHh3Kh_Ck_NsSbz9z_iuR4VIPWHW3AaaD1Y83g/viewform" target="_blank" rel="noopener">Get launch updates</a></p>
+<p class="refs"><a href="https://www.tesla.com/support/robotaxi/cybercab" target="_blank" rel="noopener">Learn about the Tesla Cybercab <span aria-hidden="true">&#8599;</span></a><span class="sep" aria-hidden="true">&middot;</span><a href="https://x.com/robotaxi" target="_blank" rel="noopener">Follow @robotaxi on X <span aria-hidden="true">&#8599;</span></a></p>
 </main>
 <div class="hero-foot">&copy; 2026 Pinellas Cybercab &middot; Pinellas County, Florida</div>
 </div>
+<aside class="watch" aria-label="Video of a Cybercab driving, from X">
+<blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-width="300" data-conversation="none"><p lang="en" dir="ltr">Ready for whatever the weekend brings</p>&mdash; Robotaxi (@robotaxi) <a href="https://twitter.com/robotaxi/status/2118822264066236488">November 6, 2026</a></blockquote>
+</aside>
 <footer class="legal">
 <p>Pinellas Cybercab is a planned business in Pinellas County, Florida. It has not yet been formed, and this website is for general information only. Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security or investment, and we are not accepting money or commitments of any kind through this site. Signing up only subscribes you to news about the planned service. Pinellas Cybercab is independent and is not affiliated with, sponsored by, or endorsed by Tesla, Inc. 'Tesla' and 'Cybercab' are trademarks or pending trademarks of Tesla, Inc., used here only to describe vehicles.</p>
-<p class="credit">Photo: Daniel Lu, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg">Tesla Cybercab at Santana Row</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped.</p>
+<p class="credit">Car photo: Daniel Lu, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_on_Interstate_280_near_Palo_Alto_dllu.jpg">Tesla Cybercab on Interstate 280 near Palo Alto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, modified (cut out, color graded and composited on a new background). This image is shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The embedded video is a post by @robotaxi on X and remains the property of its owner.</p>
 </footer>
-<script>
-(function(){
-  var FIELD = {
-    email: 'entry.2113014029',
-    firstName: 'entry.1894138721',
-    lastName: 'entry.1750929432',
-    phone: 'entry.1728785600'
-  };
-  var endpoint = 'https://docs.google.com/forms/d/e/1FAIpQLSf0vR-VcAvpoHh3Kh_Ck_NsSbz9z_iuR4VIPWHW3AaaD1Y83g/formResponse';
-  var form = document.getElementById('signup');
-  var thanks = document.getElementById('thanks');
-  function isWired(id){
-    return id && id.indexOf('ENTRY_') !== 0;
-  }
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    var email = document.getElementById('email');
-    if(!form.checkValidity()){
-      form.reportValidity();
-      return;
-    }
-    var btn = form.querySelector('button');
-    if(isWired(FIELD.email)){
-      var body = new FormData();
-      body.append(FIELD.email, email.value);
-      if(isWired(FIELD.firstName)) body.append(FIELD.firstName, document.getElementById('first-name').value);
-      if(isWired(FIELD.lastName)) body.append(FIELD.lastName, document.getElementById('last-name').value);
-      if(isWired(FIELD.phone)) body.append(FIELD.phone, document.getElementById('phone').value);
-      btn.disabled = true;
-      fetch(endpoint, {method:'POST', mode:'no-cors', body:body}).catch(function(){});
-    }
-    Array.prototype.forEach.call(form.querySelectorAll('input, .signup-actions, .signup-label'), function(el){
-      el.hidden = true;
-    });
-    thanks.hidden = false;
-  });
-})();
-</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </body>
 </html>
