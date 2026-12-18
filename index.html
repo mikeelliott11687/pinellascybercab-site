@@ -36,11 +36,14 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,6.4vw,
 .refs a:hover{text-decoration-color:#ffd2b0;color:#ffd2b0}
 .refs .sep{margin:0 12px;opacity:.85}
 .hero-foot{margin-top:auto;text-align:center;font-size:.8rem;opacity:.75;letter-spacing:.06em}
+.showcase{background:#0d0f1a;padding:clamp(36px,6vw,72px) clamp(16px,5vw,64px)}
+.showcase figure{max-width:1080px;margin:0 auto;padding:1px;border-radius:16px;background:linear-gradient(135deg,rgba(255,154,90,.55),rgba(123,92,255,.45));box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 48px rgba(255,154,90,.10),0 0 64px rgba(123,92,255,.10)}
+.showcase img{display:block;width:100%;height:auto;border-radius:15px}
 .legal{background:#0d0f1a;padding:32px clamp(20px,5vw,64px) 48px}
 .legal p{max-width:72ch;margin:0 auto;font-size:.8rem;line-height:1.65;font-weight:300;opacity:.82;text-align:left}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes glow{50%{opacity:.5;width:140px}}
-@media (max-width:600px){.hero{background-color:#0b0d1a;background-size:auto min(62%,calc(100% - 320px));background-position:36% 100%}.refs{flex-direction:column;flex-wrap:wrap;align-items:center;gap:10px;font-size:1rem}.refs .sep{display:none}main{margin-top:8px}h1{font-size:clamp(2rem,11vw,2.6rem)}.btn{min-width:0;padding:14px 28px}}
+@media (max-width:600px){.showcase figure{border-radius:12px}.showcase img{border-radius:11px}.hero{background-color:#0b0d1a;background-size:auto min(62%,calc(100% - 320px));background-position:36% 100%}.refs{flex-direction:column;flex-wrap:wrap;align-items:center;gap:10px;font-size:1rem}.refs .sep{display:none}main{margin-top:8px}h1{font-size:clamp(2rem,11vw,2.6rem)}.btn{min-width:0;padding:14px 28px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
@@ -56,6 +59,9 @@ h1{font-family:Orbitron,sans-serif;font-weight:800;font-size:clamp(2.2rem,6.4vw,
 </main>
 <div class="hero-foot">&copy; 2026 Pinellas Cybercab &middot; Pinellas County, Florida</div>
 </div>
+<section class="showcase" aria-label="Cybercab at the waterfront">
+<figure><img src="waterfront.jpg" width="1061" height="796" loading="lazy" decoding="async" alt="A gold Cybercab with its door open along a palm-lined waterfront at sunset"></figure>
+</section>
 <footer class="legal">
 <p>Pinellas Cybercab is a planned business in Pinellas County, Florida. It has not yet been formed, and this website is for general information only. Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security or investment, and we are not accepting money or commitments of any kind through this site. Signing up only subscribes you to news about the planned service. Pinellas Cybercab is independent and is not affiliated with, sponsored by, or endorsed by Tesla, Inc. 'Tesla' and 'Cybercab' are trademarks or pending trademarks of Tesla, Inc., used here only to describe vehicles.</p>
 </footer>
